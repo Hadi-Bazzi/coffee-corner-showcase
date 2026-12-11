@@ -17,3 +17,9 @@ Visitors can choose from ten Counter-Strike 1.3 PCs or one PlayStation 5, see av
 ## Design
 
 The visual identity takes its cues from warm café lighting after dark. Seasonal editions change the artwork, palette, and atmosphere while keeping the menu and booking controls in the same places.
+
+## Administrator dashboard
+
+Authorized administrators sign in to a dedicated staff dashboard to manage reservations, update menu items, prices and stock, and adjust gaming equipment availability, opening hours and booking settings.
+
+Administrators can switch the website between Dark and Light themes or select a seasonal design for Halloween, Christmas or Ramadan. Each seasonal theme has its own artwork and color palette.
